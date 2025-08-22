@@ -9,6 +9,11 @@ To Devlop and Advanced RAG on Langgraph and Langchain.
 -  A Graph based Architecture with Agentic Workflow
 -  Integrated hybrid search (vector + keyword) with cross-encoder reranking.
 -  boosting document retrieval precision by 30%+ compared to baseline vector search
+
+## Workflow
+
+<img width="396" height="630" alt="image" src="https://github.com/user-attachments/assets/d08818ca-ad84-48cf-8d96-4405f8e2349b" />
+
   
 ## 🛠️ Tech Stack
 
