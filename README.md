@@ -12,7 +12,8 @@ To Devlop and Advanced RAG on Langgraph and Langchain.
 
 ## Workflow
 
-<img width="396" height="630" alt="image" src="https://github.com/user-attachments/assets/d08818ca-ad84-48cf-8d96-4405f8e2349b" />
+<img width="396" height="730" alt="image" src="https://github.com/user-attachments/assets/dcd11e19-54af-4783-83b2-d520f91ef9a3" />
+
 
   
 ## 🛠️ Tech Stack
